@@ -6,7 +6,7 @@
 
 ## Summary of the Knowledgebase
 
-This knowledgebase is an agent-ready implementation guide for turning existing software into an adaptive system using feature flags, architectural discipline, and measurable performance evidence.
+This knowledgebase is an agent-ready implementation guide for turning existing software into an adaptive system using feature flags.
 
 It is organized as a deterministic workflow:
 1. `00_Context_and_Goals`: capture project context and adaptation goals.
