@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react-swc": "^4.2.3",
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.4",
     "vitest": "^4.0.18"
   }
 }
